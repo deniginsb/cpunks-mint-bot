@@ -16,7 +16,7 @@ cp .env.multi.example .env.multi
 ## Single wallet
 
 ```bash
-python3 src/cpunks_bot.py --auto-mint --delay 11.2
+python3 cpunks_bot.py --auto-mint --delay 11.2
 ```
 
 Config single wallet ada di `.env`.
@@ -32,7 +32,7 @@ Wallet sudah dibuat di:
 Run:
 
 ```bash
-python3 src/cpunks_multi_bot.py
+python3 cpunks_multi_bot.py
 ```
 
 Stop graceful:
